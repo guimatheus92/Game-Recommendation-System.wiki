@@ -3,7 +3,7 @@ This tutorial will briefly show you how to receive a game recommendation on this
 So to get started, access the link for this project available at home or through this link: [Recommendation Game System](https://recommendation-game-system.herokuapp.com/).
 After accessing the link to receive game recommendations, you will see this home page:
 
-![Index.html](https://imgur.com/kqpyHVz)
+
 
 Through the home page we can access the tutorial, a step by step of how this project was developed and the repository of this project.
 In addition to having my contacts at the bottom of the page.
